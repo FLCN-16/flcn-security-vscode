@@ -312,6 +312,6 @@
   },
   "homepage": "https://github.com/FLCN-16/flcn-security-vscode#readme",
   "dependencies": {
-    "@sentry/node": "^10.53.1"
+    "@sentry/node": "^10.58.0"
   }
 }
